@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Lina :)
 
-<!--
-**lina-zaqout/lina-zaqout** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Biomedical Informatics student at the University of Sharjah** with a growing interest in technology, AI, and the ways it can make a difference in people's lives.
 
-Here are some ideas to get you started:
+I'm early in my journey and focused on learning as much as I can, building practical experience, and growing through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Areas of Interest
+
+- Artificial Intelligence
+- Medical AI and Disease Detection
+- Software Development
+- Research
+---
+
+## Technologies
+
+**Languages:** C++  
+**AI:** Generative AI · Prompt Engineering · AI-Assisted Coding  
+
+---
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/lina-zaqout-68a97539b/)
