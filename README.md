@@ -9,7 +9,7 @@ I'm early in my journey and focused on learning as much as I can, building pract
 ## 💻 Languages & Tools
 
 **Languages:** C++  
-**AI:** Generative AI · Prompt Engineering · AI-Assisted Coding  
+**AI:** Generative AI · Prompt Engineering  
 
 ---
 
